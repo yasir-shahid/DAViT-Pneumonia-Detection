@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # setup
 ## first create a virtual enivironment with this 
 python -m venv  pneumonia(if not created)
@@ -35,3 +36,6 @@ python manage.py createsuperuser
 then python manage.py runserver
 
 admin is user id and password 
+=======
+# DAViT-Pneumonia-Detection
+>>>>>>> cc9bfa1ccd154b0682a6d329fe0de7498a889c5d
