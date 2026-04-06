@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # setup
 ## first create a virtual enivironment with this 
 python -m venv  pneumonia(if not created)
@@ -39,3 +40,6 @@ admin is user id and password
 =======
 # DAViT-Pneumonia-Detection
 >>>>>>> cc9bfa1ccd154b0682a6d329fe0de7498a889c5d
+=======
+# DAVit-Pneumonia-Detection
+>>>>>>> 1bd81a8ca9fbe190fd7ccb7a9080d5f7cc147cd6

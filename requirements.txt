@@ -1,48 +1,66 @@
-# DAViT - Domain-Adapted Vision Transformer for Pneumonia Detection
-# Python 3.11.9+
-
-# Django Framework & Dependencies
-Django==4.2.13
-djangorestframework==3.14.0
-django-cors-headers==4.3.1
-django-crispy-forms
-crispy-bootstrap5
+amqp==5.3.1
 asgiref==3.8.1
-sqlparse==0.5.0
-
-# Database
-mysqlclient==2.2.0
-
-# Deep Learning & Computer Vision
-torch>=2.0.0
-torchvision>=0.15.0
-torchaudio>=2.0.0
-
-# Image Processing
-opencv-python==4.9.0.80
-Pillow==10.2.0
-scikit-image==0.22.0
-
-# Data Science & ML
-numpy>=1.24.0,<2.0
-pandas>=2.0.0
-scikit-learn>=1.3.0
-scipy==1.12.0
-matplotlib==3.8.3
-seaborn==0.13.1
-
-# Task Queue & Caching
+async-timeout==5.0.1
+billiard==4.2.4
 celery==5.3.6
-redis==5.0.1
-kombu==5.3.5
-
-# Utilities
-requests==2.31.0
-python-dotenv==1.0.0
-tqdm==4.66.2
+certifi==2026.2.25
+charset-normalizer==3.4.5
+click==8.3.1
+click-didyoumean==0.3.1
+click-plugins==1.1.1.2
+click-repl==0.3.0
+colorama==0.4.6
+contourpy==1.3.3
+crispy-bootstrap5==2026.3
+cycler==0.12.1
+Django==4.2.13
+django-cors-headers==4.3.1
+django-crispy-forms==2.5
+djangorestframework==3.14.0
 Faker==22.0.0
-pytz==2024.1
-python-dateutil==2.8.2
-
-# Development & Debugging
+filelock==3.25.2
+fonttools==4.62.0
+fsspec==2026.2.0
+idna==3.11
+ImageIO==2.37.3
+Jinja2==3.1.6
+joblib==1.5.3
+kiwisolver==1.5.0
+kombu==5.3.5
+lazy-loader==0.5
+MarkupSafe==3.0.3
+matplotlib==3.8.3
+mpmath==1.3.0
+mysqlclient==2.2.0
+networkx==3.6.1
+numpy==1.26.4
+opencv-python==4.9.0.80
+packaging==26.0
+pandas==3.0.1
+pillow==10.2.0
+prompt_toolkit==3.0.52
 psutil==5.9.6
+pyparsing==3.3.2
+python-dateutil==2.8.2
+python-dotenv==1.0.0
+pytz==2024.1
+redis==5.0.1
+requests==2.31.0
+scikit-image==0.22.0
+scikit-learn==1.8.0
+scipy==1.12.0
+seaborn==0.13.1
+six==1.17.0
+sqlparse==0.5.0
+sympy==1.14.0
+threadpoolctl==3.6.0
+tifffile==2026.3.3
+torch==2.10.0
+torchaudio==2.10.0
+torchvision==0.25.0
+tqdm==4.66.2
+typing_extensions==4.15.0
+tzdata==2025.3
+urllib3==2.6.3
+vine==5.1.0
+wcwidth==0.6.0
